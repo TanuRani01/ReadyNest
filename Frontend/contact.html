@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ReadyNest: Contact and Careers</title>
+<style>body{font-family:sans-serif;background:#111;color:#fff;max-width:420px;margin:40px auto;padding:0 16px}input,select,textarea,button{width:100%;box-sizing:border-box;padding:12px;margin:8px 0;border-radius:8px;border:0}button{background:#ff7b00;color:#fff}a{color:#ff9d3d}</style>
+</head>
+<body>
+<a href="index.html">Home</a>
+<h1>Contact and Careers</h1>
+<form id="f">
+  <select name="kind"><option value="Contact">Contact us</option><option value="Job">Job application</option></select>
+  <input name="name" placeholder="Your name" maxlength="100" required>
+  <input name="email" type="email" placeholder="Email" required>
+  <textarea name="message" rows="5" maxlength="2000" placeholder="Message, or the role and your skills" required></textarea>
+  <button>Send</button>
+</form>
+<p id="msg"></p>
+<script>
+const f = document.getElementById('f');
+f.onsubmit = async e => {
+  e.preventDefault();
+  const res = await fetch('/api/enquiry/save', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(Object.fromEntries(new FormData(f))) });
+  document.getElementById('msg').textContent = (await res.json()).message || 'Could not send.';
+  if (res.ok) f.reset();
+};
+</script>
+</body>
+</html>
