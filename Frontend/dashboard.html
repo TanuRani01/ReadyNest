@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ReadyNest Dashboard</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <h2>ReadyNest</h2>
+        </div>
+
+        <ul>
+
+            <li class="active">
+                <i class="fa-solid fa-house"></i>
+                <span>Dashboard</span>
+            </li>
+
+            <li>
+                <i class="fa-solid fa-calendar-days"></i>
+                <span>Class Schedule</span>
+            </li>
+
+            <li>
+                <i class="fa-solid fa-user-check"></i>
+                <span>Attendance</span>
+            </li>
+
+            <li>
+                <i class="fa-solid fa-book-open"></i>
+                <span>Resources</span>
+            </li>
+
+            <li>
+                <i class="fa-solid fa-file-lines"></i>
+                <span>Assignments</span>
+            </li>
+
+            <li>
+                <i class="fa-solid fa-bell"></i>
+                <span>Notifications</span>
+            </li>
+
+            <li>
+                <i class="fa-solid fa-user"></i>
+                <span>Profile</span>
+            </li>
+
+            <li>
+                <i class="fa-solid fa-gear"></i>
+                <span>Settings</span>
+            </li>
+
+            <li class="logout">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                <span>Logout</span>
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main -->
+
+    <main class="main">
+
+        <!-- Navbar -->
+
+        <header class="navbar">
+
+            <div class="search">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                type="text"
+                placeholder="Search...">
+
+            </div>
+
+            <div class="nav-right">
+
+                <button class="theme-btn">
+
+                    🌙
+
+                </button>
+
+                <i class="fa-solid fa-bell notification"></i>
+
+                <div class="profile">
+
+                    <img
+                    src="https://i.pravatar.cc/100"
+                    alt="Profile">
+
+                    <div>
+
+                        <h4>Tanu</h4>
+
+                        <small>Student</small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- Welcome -->
+
+        <section class="welcome">
+
+            <div>
+
+                <h1>
+
+                    Welcome Back 👋
+
+                </h1>
+
+                <p>
+
+                    Continue your learning journey.
+
+                </p>
+
+            </div>
+
+            <button>
+
+                Join Live Class
+
+            </button>
+
+        </section>
+
+        <!-- Cards -->
+
+        <section class="cards">
+
+            <div class="card">
+
+                <h3>
+
+                    Attendance
+
+                </h3>
+
+                <h1>
+
+                    100%
+
+                </h1>
+
+            </div>
+
+            <div class="card">
+
+                <h3>
+
+                    Internship XP
+
+                </h3>
+
+                <h1>
+
+                    4.5 XP
+
+                </h1>
+
+            </div>
+
+            <div class="card">
+
+                <h3>
+
+                    Completed Sessions
+
+                </h3>
+
+                <h1>
+
+                    24
+
+                </h1>
+
+            </div>
+
+            <div class="card">
+
+                <h3>
+
+                    Upcoming Classes
+
+                </h3>
+
+                <h1>
+
+                    2
+
+                </h1>
+
+            </div>
+
+        </section>
+
+        <!-- Recent Classes -->
+         <section class="cards">
+
+            <div class="card">
+
+               <h2>Attendance Overview</h2>
+
+               <canvas id="AttendanceChart"></canvas>
+
+            </div>
+
+            </section>
+
+        <section class="table-card">
+
+            <div class="table-header">
+
+                <h2>
+
+                    Upcoming Classes
+
+                </h2>
+
+            </div>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Course</th>
+
+                        <th>Date</th>
+
+                        <th>Time</th>
+
+                        <th>Status</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+
+                        <td>HTML & CSS</td>
+
+                        <td>02 Jan</td>
+
+                        <td>10:00 AM</td>
+
+                        <td>
+
+                            <span class="status">
+
+                                Live
+
+                            </span>
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>JavaScript</td>
+
+                        <td>04 Jan</td>
+
+                        <td>11:00 AM</td>
+
+                        <td>
+
+                            <span class="status">
+
+                                Upcoming
+
+                            </span>
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Java Spring Boot</td>
+
+                        <td>07 Jan</td>
+
+                        <td>03:00 PM</td>
+
+                        <td>
+
+                            <span class="status">
+
+                                Upcoming
+
+                            </span>
+
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+</div>
+<script src ="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="dashboard.js"></script>
+
+</body>
+</html>

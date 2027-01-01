@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReadyNest: Create your account</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+<link rel="stylesheet" href="login.css">
+</head>
+<body>
+<main class="card">
+
+    <h1>Create your account</h1>
+
+    <form id="f">
+
+        <div class="field">
+            <i class="fa-regular fa-user"></i>
+            <input type="text" id="name" placeholder="Full Name" required>
+        </div>
+
+        <div class="field">
+            <i class="fa-regular fa-envelope"></i>
+            <input type="email" id="email" placeholder="Email Address" required>
+        </div>
+
+        <div class="field">
+            <i class="fa-solid fa-lock"></i>
+            <input type="password" id="password" placeholder="Password" required>
+        </div>
+
+        <div class="field">
+            <i class="fa-solid fa-lock"></i>
+            <input type="password" id="confirmPassword" placeholder="Confirm Password" required>
+        </div>
+
+        <button class="login" type="submit">
+            Sign Up
+        </button>
+
+        <p class="signup">
+            Already have an account?
+            <a href="login.html">Login</a>
+        </p>
+
+    </form>
+
+</main>
+<script src="auth.js"></script>
+</body>
+</html>

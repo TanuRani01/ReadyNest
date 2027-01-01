@@ -1,0 +1,6 @@
+# user accounts and keys: never upload
+server/data/
+*.mv.db
+.env
+# build output
+target/
