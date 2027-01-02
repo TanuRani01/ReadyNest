@@ -1,21 +1,27 @@
-# ReadyNest: tech stack
+# ReadyNestCorp Corporate App: Tech Stack
+
+Live: https://readynest-oc37.onrender.com
 
 ## Frontend (`Frontend/`)
 - HTML, CSS and JavaScript
 - Google Fonts and Font Awesome
 
-## Server used by the login pages (`server/`)
+## Backend (`server/`)
 - Java 21 and Spring Boot 4.2.1, built with Maven
-- H2 file database
+- REST APIs and Spring JDBC
 - BCrypt password hashing
-- Authenticator app codes (TOTP) for sign in and password reset
+- Authenticator app codes (TOTP)
 
-## Original backend (`backend/`)
-- Java and Spring Boot. Not yet connected to the current pages.
+## Database
+- PostgreSQL on Neon (live website)
+- H2 file database (local development)
 
-## Status
-- Sign up: working
-- Sign in with authenticator code: still being fixed (the check may be switched off for testing)
-- Password reset and dashboard: still being fixed
-- Runs on a local computer only
+## Deployment
+- Docker on Render
+- Source code on GitHub
 
+## Features
+- Admin and Employee login
+- Employees and projects
+- Attendance and leave
+- Contact and job application forms
