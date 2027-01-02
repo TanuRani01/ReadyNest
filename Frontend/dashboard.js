@@ -1,8 +1,8 @@
 const $ = id => document.getElementById(id);
-const icons = { Dashboard: 'house', 'Class Schedule': 'calendar-days', Attendance: 'user-check', Resources: 'book-open',
+const icons = { Dashboard: 'house', 'Work schedule': 'calendar-days', Attendance: 'user-check', Resources: 'book-open',
     Assignments: 'file-lines', Notifications: 'bell', Employees: 'users', Projects: 'diagram-project',
     Leave: 'plane-departure', Leaderboard: 'trophy', Enquiries: 'envelope', Profile: 'user', Settings: 'gear', Logout: 'right-from-bracket' };
-const kinds = { 'Class Schedule': 'class', Resources: 'resource', Assignments: 'assignment', Notifications: 'notice' };
+const kinds = { 'Work schedule': 'class', Resources: 'resource', Assignments: 'assignment', Notifications: 'notice' };
 let data, extra, chart, page = 'Dashboard', filter = 'All';
 const blank = 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><rect width="40" height="40" fill="#cbd5e1"/><circle cx="20" cy="15" r="7" fill="#fff"/><path d="M6 40a14 14 0 0128 0" fill="#fff"/></svg>');
 const rank = () => extra.board.findIndex(b => b.email === extra.email) + 1;
